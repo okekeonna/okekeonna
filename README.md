@@ -11,9 +11,3 @@ I'm drawn to the places where software meets the physical world  robotics, compu
 **Robotics & simulation:** ROS 2 · MuJoCo · Gymnasium  
 **Machine learning & vision:** PyTorch · OpenCV · NumPy  
 **Development:** Git · Docker · Linux / WSL
-
-## Currently exploring
-
-- Reinforcement learning and robot manipulation
-- Computer vision and perception for autonomous systems
-- Embodied AI and learning-based control
