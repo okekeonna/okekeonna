@@ -2,7 +2,7 @@
 
 **mechatronics engineering @ university of waterloo**
 
-working and building at the intersection of software and the physical world so... robotics, computer vision, autonomous systems and physical AI, all the good stuff ;)
+working and building at the intersection of software and the physical world so, robotics, computer vision, autonomous systems and physical AI... basically all the good stuff ;)
 
 [**Portfolio**](https://onnaokeke.com) · [**LinkedIn**](www.linkedin.com/in/onna-okeke) 
 
