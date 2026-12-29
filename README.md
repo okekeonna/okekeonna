@@ -7,4 +7,4 @@ Working at the intersection of software and the physical world so... robotics, c
 
 ## My toolbox
 
-**Languages:** Python · C++ · JavaScript / TypeScript  **Robotics & simulation:** ROS 2 · MuJoCo · Gymnasium  **Machine learning & vision:** PyTorch · OpenCV · NumPy  **Development:** Git · Docker · Linux / WSL
+Python · C++ · JavaScript · ROS 2 · MuJoCo · Gymnasium · PyTorch · OpenCV · NumPy · Git · Docker · Linux / WSL · LLM Agents · OpenCV
