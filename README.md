@@ -10,6 +10,6 @@ working and building at the intersection of software and the physical world so..
 
 Python · C++ · JavaScript · ROS 2 · MuJoCo · Gymnasium · PyTorch · OpenCV · NumPy · Git · Docker · Linux / WSL · LLM Agents · OpenCV
 
-<img width="700" height="300" alt="profilegif" src="https://github.com/user-attachments/assets/9fc0cd65-a682-4486-b80e-df22864baf2a" />
+<img width="640" height="427" alt="gitgif" src="https://github.com/user-attachments/assets/399afae2-85ea-417c-8e7c-1136259ed81b" />
 
-Background pixel art originally created by thisdemon on Tumblr (archived via [Pinterest](https://pinterest.com)).
+@pixeljeff
